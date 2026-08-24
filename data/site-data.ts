@@ -114,6 +114,8 @@ export const members = [
   { name: "K.Bharagav", role: "DJ Head", photo: "/images/members/bharagav.jpeg" },
   { name: "P.Chennakrishna", role: "Memkber", photo: "/images/members/Chennakrishna.jpeg" },
   { name: "T.Chandu", role: "Founder", photo: "/images/members/chandu.jpeg" },
+  { name: "T.Domodar", role: "Founder", photo: "/images/members/domodar.jpg" },
+  { name: "Seshaiah", role: "Founder", photo: "/images/members/seshanna.jpg" },
 ];
 
 // ------------------------------------------------------------
