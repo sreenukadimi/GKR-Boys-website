@@ -12,9 +12,9 @@ export const siteInfo = {
   pincode: "524309",
   tagline:
     "A youth group from GKR village celebrating Ganesh Chaturthi every year with idols, immersion, lucky draws, and community memories.",
-  instagram: "https://www.instagram.com/its_srinu_3?igsi=Y28yNHhvN2draHVh&utm_source=qr", // change to your real handle
+  instagram: "https://www.instagram.com/gkr_padmashali_boys?igsi=MXEyNGp0MWkzdmd4cA==", // change to your real handle
   email: "sreenukadimi9@gmail.com",
-  phones: ["9505237949", "7997645228", "9505786742"],
+  phones: ["+91 9505237949", "+91 7997645228", "+91 9505786742"],
   mapsLink: "https://maps.app.goo.gl/QH4gnYNU6hfrRAsj7?g_st=iw", // paste your Google Maps share link here
   nextFestivalDate: "2026-09-14T00:00:00", // used by the countdown timer, format: YYYY-MM-DDTHH:MM:SS
   upiId: "yourvpa@ybl", // your real UPI ID
@@ -100,15 +100,14 @@ export const gangPhotos = [
 // photo: path in /public/images/members/, e.g. "/images/members/ravi.jpg"
 // ------------------------------------------------------------
 export const members = [
-  { name: "K.Srinu", role: "Founder", photo: "/images/members/Sreenu.jpeg" },
-  { name: "Ch.Rakesh", role: "co-founder", photo: "/images/members/Rakesh.jpeg" },
-  { name: "Ch.Madhu", role: "Team Head", photo: "/images/members/madhu.jpeg" },
-  { name: "K.Srinivasulu", role: "Member", photo: "/images/members/Srinu.jpeg" },
+  { name: "K.Srinivasulu", role: "Founder", photo: "/images/members/Srinu.jpeg" },
+  { name: "Ch.Madhu", role: "co-Founder", photo: "/images/members/madhu.jpeg" },
+  { name: "K.Srinu", role: "Developer", photo: "/images/members/Sreenu.jpeg" },
+  { name: "Ch.Rakesh", role: "Team Head", photo: "/images/members/Rakesh.jpeg" },
   { name: "ch.Srinadh", role: "Member", photo: "/images/members/Srinadh.jpeg" },
   { name: "Ch.Harish", role: "Member", photo: "/images/members/harish.jpeg" },
   { name: "G.Ramakrishna", role: "Member", photo: "/images/members/ramki.jpeg" },
   { name: "ch.Srinadh", role: "Member", photo: "/images/members/siva.jpeg" },
-  { name: "T.Srinivasulu", role: "Member", photo: "/images/members/srinivasulu.jpeg" },
   { name: "T.Srinivasulu", role: "Member", photo: "/images/members/srinivasulu.jpeg" },
   { name: "G.Paven teja", role: "Member", photo: "/images/members/paven.jpeg" },
   { name: "K.Bharagav", role: "DJ Head", photo: "/images/members/bharagav.jpeg" },
