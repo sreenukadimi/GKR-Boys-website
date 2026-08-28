@@ -1,5 +1,5 @@
 import { siteInfo } from "@/data/site-data";
-import Countdown from "./Countdown";
+import FestivalArea from "./FestivalArea";
 
 export default function Hero() {
   return (
@@ -29,12 +29,7 @@ export default function Hero() {
           </a>
         </div>
 
-        <div style={{ marginTop: "3.5rem" }}>
-          <p className="eyebrow" style={{ marginBottom: "0.8rem" }}>
-            Aagaman loading…
-          </p>
-          <Countdown targetDate={siteInfo.nextFestivalDate} />
-        </div>
+        <FestivalArea />
       </div>
     </section>
   );

@@ -30,7 +30,7 @@ export const idols = [
     year: "2026",
     date: "14 Sep 2026",
     status: "Soon", // "Soon" or "Album"
-    sponsoredBy: "Akhil",
+    sponsoredBy: "..?",
     image: "/images/idols/2026.jpg",
     galleryLink: "",
   },
@@ -111,10 +111,10 @@ export const members = [
   { name: "T.Srinivasulu", role: "Member", photo: "/images/members/Srinivasulu.jpeg" },
   { name: "G.Paven teja", role: "Member", photo: "/images/members/paven.jpeg" },
   { name: "K.Bharagav", role: "DJ Head", photo: "/images/members/bharagav.jpeg" },
-  { name: "P.Chennakrishna", role: "Memkber", photo: "/images/members/Chennakrishna.jpeg" },
-  { name: "T.Chandu", role: "Founder", photo: "/images/members/chandu.jpeg" },
-  { name: "T.Domodar", role: "Founder", photo: "/images/members/domodar.jpg" },
-  { name: "Seshaiah", role: "Founder", photo: "/images/members/seshanna.jpg" },
+  { name: "P.Chennakrishna", role: "Member", photo: "/images/members/Chennakrishna.jpeg" },
+  { name: "T.Chandu", role: "Member", photo: "/images/members/chandu.jpeg" },
+  { name: "T.Domodar", role: "Member", photo: "/images/members/domodar.jpg" },
+  { name: "Seshaiah", role: "Member", photo: "/images/members/seshanna.jpg" },
 ];
 
 // ------------------------------------------------------------
