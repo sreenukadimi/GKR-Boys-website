@@ -16,7 +16,7 @@ export const siteInfo = {
   email: "sreenukadimi9@gmail.com",
   phones: ["+91 9505237949", "+91 7997645228", "+91 9505786742"],
   mapsLink: "https://maps.app.goo.gl/QH4gnYNU6hfrRAsj7?g_st=iw", // paste your Google Maps share link here
-  nextFestivalDate: "2026-09-14T00:00:00", // used by the countdown timer, format: YYYY-MM-DDTHH:MM:SS
+  nextFestivalDate: "2027-09-04T00:00:00", // used by the countdown timer, format: YYYY-MM-DDTHH:MM:SS
   upiId: "yourvpa@ybl", // your real UPI ID
 };
 
@@ -27,12 +27,20 @@ export const siteInfo = {
 // ------------------------------------------------------------
 export const idols = [
   {
+    year: "2027",
+    date: "04 Sep 2027",
+    status: "soon", // "Soon" or "Album"
+    sponsoredBy: "..?",
+    image: "/images/idols/2027.jpg",
+    galleryLink: "",
+  },
+  {
     year: "2026",
     date: "14 Sep 2026",
-    status: "Soon", // "Soon" or "Album"
-    sponsoredBy: "..?",
+    status: "Album", // "Soon" or "Album"
+    sponsoredBy: "Ch.Hari",
     image: "/images/idols/2026.jpg",
-    galleryLink: "",
+    galleryLink: "https://photos.app.goo.gl/yTouBp1TpeCbVRk5A",
   },
   {
     year: "2025",
@@ -64,6 +72,12 @@ export const idols = [
 // NIMARJANAM (immersion) GALLERY — one card per year.
 // ------------------------------------------------------------
 export const immersions = [
+  {
+    year: "2026",
+    label: "Immersion album",
+    image: "/images/idols/2026.jpg",
+    galleryLink: "https://photos.app.goo.gl/yTouBp1TpeCbVRk5A",
+  },
   {
     year: "2025",
     label: "Immersion album",
